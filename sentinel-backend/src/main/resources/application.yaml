@@ -1,3 +1,13 @@
 spring:
   application:
     name: sentinel-backend
+
+server:
+  port: 8082
+
+#configurations
+#database configurations
+
+#email configurations
+
+#oauth2 configurations
