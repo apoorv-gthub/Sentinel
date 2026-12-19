@@ -8,6 +8,8 @@ server:
 #configurations
 #database configurations
 
+#mysql configurations
+
 #email configurations
 
 #oauth2 configurations
