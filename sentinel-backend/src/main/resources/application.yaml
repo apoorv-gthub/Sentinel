@@ -1,6 +1,8 @@
 spring:
   application:
     name: sentinel-backend
+  profiles:
+    active: dev
 
 server:
   port: 8082
